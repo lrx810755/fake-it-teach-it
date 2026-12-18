@@ -1,4 +1,5 @@
 # Worst-advice entry: one confessional line, written verbatim.
+# The line runs 137 characters, inside the 140-character limit.
 import os
 
 ADVICE_LINE = "Uncle Ray said 'fake it till you make it'; I nodded through one 9:02 meeting and now teach onboarding, Googling acronyms in the bathroom."
